@@ -1,0 +1,22 @@
+# Python artifacts
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# Large data/output files
+/paper_figures
+/The_Fidelity_Accuracy_Gap_in_Explainable_Reasoning_Verification__A_Formal_Decision_Pivot_Metric_for_Compact_Reasoning_Engines
+/results_google_gemma_2_2b_it_reextracted.csv
+/results_HuggingFaceTB_SmolLM3_3B_reextracted.csv
+/results_microsoft_Phi_3_mini_4k_instruct_reextracted.csv
+/results_Qwen_Qwen2.5_Math_1.5B_Instruct_reextracted.csv
+/results_google_gemma_2_2b_it.csv
+/results_HuggingFaceTB_SmolLM3_3B.csv
+/results_microsoft_Phi_3_mini_4k_instruct.csv
+/results_Qwen_Qwen2.5_Math_1.5B_Instruct.csv
+/The Fidelity-Accuracy Gap in Explainable Reasoning Verification A Formal Decision Pivot Metric for Compact Reasoning Engines (1).pdf
+The Fidelity-Accuracy Gap in Explainable Reasoning Verification A Formal Decision Pivot Metric for Compact Reasoning Engines (2).docx
+/regenerate_figures.py
+/gold_pivots.csv
